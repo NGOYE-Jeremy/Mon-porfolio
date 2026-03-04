@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>portfolio de ngoye jeremy</title>
+</head>
+<body>
+    <header>
+        <div class="logo">portfolio</div>
+        <ul id="menu_hamburger">
+            <i class="fas fa-times" onclick="close_menu()"></i>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="pages_principales/page_service/service.html">Services</a></li>
+            <li><a href="pages_principales/page_projet/projet.html">Projets</a></li>
+            <li><a href="pages_principales/page_qui_suis_je/qui_suis_je.html">Qui suis-je ?</a></li>
+            <li><a href="#contacts">Contactes</a></li>
+        </ul>
+        <i class="fas fa-bars" onclick="open_menu()"></i>
+    </header>
+
+    <section class="home">
+        <div class="left-right">
+            <div class="left">
+                <img src="images/image-A.jpg" alt="photo-de-profil">
+            </div>
+            <div class="right">
+                <h1 id="titre_h1">Salut, je suis NGOYE Jeremy</h1><br>
+                <h3>Je suis un développeur front-end</h3><br>
+                <p>Si vous voulez des sites web à couper le souffle, avec des animations fluides,
+                    utilisable sur tous vos écrans, et un design à part entière vous êtes au bon
+                    endroit ! <br><br>
+                    Je vous laisse apprécier mon travail rien que par ce site.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="titre">
+            <div class="line-top"></div>
+            <p>MES SERVICES</p>
+            <div class="line-bottom"></div>
+        </div>
+
+        <div class="grid-items">
+            <div class="item">
+                <i class="fas fa-concierge-bell"></i><br><br>
+                <p class="title">Création de sites vitrines</p><br><br>
+                <p>Offrez à votre entreprise une vitrine digitale
+                    qui inspire confiance et professionnalisme. 
+                    Je conçois des sites modernes, responsives et 
+                    adaptés à vos besoins locaux.</p>
+            </div>
+            <div class="item">
+                <i class="fas fa-paint-brush"></i><br><br>
+                <p class="title">Refonte visuelle de sites existants</p><br><br>
+                <p>Votre site mérite mieux qu’un design dépassé.
+                    Je modernise votre interface pour offrir à 
+                    vos visiteurs une expérience fluide, élégante et mobile-friendly</p>
+            </div>
+            <div class="item">
+                <i class="fas fa-code"></i><br><br>
+                <p class="title">Intégration HTML/CSS à partir de maquettes</p><br><br>
+                <p>Vous avez une idée ou une maquette ? Je la transforme 
+                    en un site fonctionnel, fidèle à votre vision, avec un
+                    code propre et responsive.</p>
+            </div>
+        </div>
+        <div class="grid-items-2">
+            <div class="item">
+                <i class="fas fa-bullhorn"></i><br><br>
+                <p class="title">Création de landing pages pour événements ou promotions</p><br><br>
+                <p>Une page, un message, un impact. Je crée des landing pages 
+                    efficaces pour vos campagnes, vos événements ou vos lancements produits.</p>
+            </div>
+            <div class="item">
+                <i class="fas fa-lightbulb"></i><br><br>
+                <p class="title">Conseil et accompagnement visuel</p><br><br>
+                <p>Besoin d’un regard expert sur votre site ? Je vous guide dans le choix des couleurs,
+                     typographies et éléments graphiques pour un rendu professionnel et cohérent.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projet" id="projet">
+        <div class="titre">
+            <div class="line-top"></div>
+            <p>MES PROJETS</p>
+            <div class="line-bottom"></div>
+        </div>
+        <div class="grid-projet">
+            <div class="item-p">
+                <img src="images/coffe-coffe.png" alt="photo-de-site-web" class="pht-site">
+                <p class="nom">Coffe</p>
+                <p class="descriptions">
+                    Ce projet consiste en la création d’un site vitrine pour un café de quartier,
+                     avec une mise en avant de l’ambiance du lieu, des boissons proposées, et des 
+                     horaires d’ouverture. L’objectif est de permettre aux clients de découvrir le
+                      café en ligne, consulter le menu, et localiser facilement l’établissement.
+                       Le design est chaleureux, responsive, et intègre des icônes illustratives
+                        ainsi qu’une typographie conviviale.
+                </p>
+                <div class="btn-visit"><a href="projets/coffe.com/index.html" class="visiter-btn">Clickez ici pour visiter <i class="fas fa-share"></i></a></div>
+            </div>
+            <div class="item-p">
+                <img src="images/style-chic.png" alt="photo-de-site-web" class="pht-site">
+                <p class="nom">Style & Chic</p>
+                <p class="descriptions">
+                    Ce site présente une boutique de prêt-à-porter avec une sélection 
+                    de produits, des informations sur les collections, et des conseils
+                     de style. Il permet aux visiteurs de découvrir l’univers de la marque,
+                      de consulter les nouveautés, et de prendre contact. Le design est épuré
+                       et moderne, avec une navigation fluide adaptée aux mobiles. Le projet 
+                       met l’accent sur l’identité visuelle et la valorisation des produits.
+                </p>
+                <div class="btn-visit"><a href="projets/style-&-chic/index.html" class="visiter-btn">Clickez ici pour visiter <i class="fas fa-share"></i></a></div>
+            </div>
+            <div class="item-p">
+                <img src="images/ecomec-com.png" alt="photo-de-site-web" class="pht-site">
+                <p class="nom">ecomec</p>
+                <p class="descriptions">
+                    Ce projet e-commerce permet à une entreprise locale de vendre
+                     ses produits en ligne. Il inclut un catalogue, un panier, un 
+                     système de commande, et une page de contact. L’objectif est de 
+                     faciliter l’accès aux produits pour les clients, tout en offrant
+                      une interface claire et sécurisée. Le site est optimisé pour le 
+                      mobile, avec des effets CSS discrets et une typographie lisible.
+                </p>
+                <div class="btn-visit"><a href="projets/ecomec.com/index.html" class="visiter-btn">Clickez ici pour visiter <i class="fas fa-share"></i></a></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="qui" id="qui">
+        <div class="titre">
+            <div class="line-top"></div>
+            <p>QUI SUIS-JE ?</p>
+            <div class="line-bottom"></div>
+        </div>
+
+        <div class="div-biograph-content">
+            <div class="biographie-div">
+                <p class="text-biographie">
+                    Je m'appelle <span class="important-span">NGOYE Jeremy</span>, <span class="important-span">étudiant en Licence 2
+                    </span class="important-span"> à l'<span class="important-span">INPTIC</span>
+                    Gabon, passionné par le <span class="important-span">développement web</span> 
+                    et les technologies numériques. 
+                    À <span class="important-span">21 ans</span>, 
+                    je me spécialise en <span class="important-span">front-end</span>,
+                     avec une approche centrée sur 
+                    l’accessibilité, la performance et l’expérience utilisateur. Curieux et
+                    autodidacte, je transforme chaque projet en opportunité d’apprentissage
+                    et d’innovation. Mon objectif : <span class="important-span"> mettre mes compétences au service des 
+                    PME locales et contribuer à la digitalisation du Gabon.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="titre">
+            <div class="line-top"></div>
+            <p>CONTACTES</p>
+            <div class="line-bottom"></div>
+        </div>
+
+        <div class="left-right">
+            <form class="formulaire" action="https://formspree.io/f/xjgenwpj" method="POST">
+                <h1>envoyez moi un message</h1>
+                <label for="name">nom</label>
+                <input type="text" id="name"> <br>
+                <label for="email">email</label>
+                <input type="email" id="email"> <br>
+                <label for="message">message</label>
+                <textarea name="message" id="message" placeholder="message"></textarea> <br>
+                <button type="submit" class="submit">envoyer</button>
+            </form>
+        </div>
+
+        <div class="contacts-links">
+            <div class="icon-contact position">
+                <i class="fas fa-home"></i>
+                Libreville / Pk12 / Gabon
+            </div>
+            <div class="icon-contact boite-mail">
+                <i class="fas fa-envelope"></i>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jeremyfils55055@gmail.com" target="_blank">jeremyfils55055@gmail.com</a>
+            </div>
+            <div class="icon-contact telephone">
+                <i class="fas fa-phone"></i>
+                +241 077-69-35-82
+            </div>
+            <div class="social-media"></div>
+        </div>
+    </section>
+
+    <section class="footer">
+        @copyrighting 2025 by NGOYE Jeremy programmeur
+    </section>
+
+    <script src="style.js"></script>
+</body>
+</html>

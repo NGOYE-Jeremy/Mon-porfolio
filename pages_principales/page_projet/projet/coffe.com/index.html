@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>site de caffé</title>
+</head>
+<body>
+    <header>
+        <div class="logo-div">
+            ☕<span>coffee</span>
+        </div>
+        <img src="images/menu-button_icon-icons.com_72989.png" class="icon" id="icon">
+        <ul id="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about-us">About</a></li>
+            <li><a href="#menuv">Menu</a></li>
+            <li><a href="#testimonals">testimonals</a></li>
+            <li><a href="#container-5">Gallerie</a></li>
+            <li><a href="#container-6">Contacts</a></li>
+        </ul>
+        <a href="C:\Users\H P\Desktop\mon-profil\index-p.html">
+            <button class="btn">
+                <i class="fas fa-arrow-left"></i>
+                <span>Porfolio</span>
+            </button>
+        </a>
+    </header>
+
+    <main class="container">
+        <div class="left">
+            <h1>Best Coffee</h1>
+            <h3>Lorem ipsum dolor, sit amet consectetur
+                 adipisicing <br> dolores di
+                 gnissimos ullam fugiat 
+            </h3>
+            <p>Lorem ipsum dolor sit amet consectetur, 
+                adipisicing elit. Reprehenderit, id sit <br>
+                 recusandae consectetur cum a pariatur 
+            </p>
+            <div class="buttons">
+                <button class="btn-1">connexion</button>
+                <button class="btn-2">inscription</button>
+            </div>
+        </div>
+
+        <div class="right">
+            <img src="images/image-2.png">
+        </div>
+    </main>
+
+    <section class="about-us" id="about-us">
+        <div class="left-about">
+            <img src="images/image-3.jpg">
+        </div>
+        <div class="right-about">
+            <div class="titre">
+                <h1>ABOUT US</h1>
+                <div class="line-bottom"></div>
+            </div>
+            <p>
+                Lorem ipsum dolor, sit amet consectetur 
+                adipisicing <br> elit. Accusantium esse rerum
+                earum natus nihil <br> non adipisci qui animi
+                ipsum fugiat! Ab aut <br> delectus enim temp
+                oribus repudiandae rem atque! <br> Natus, dolorum!
+            </p>
+            <div class="icones">
+                <a href="#"><img src="images/icon-facebook.png"></a>
+                <a href="#"><img src="images/icon-insta.png"></a>
+                <a href="#"><img src="images/icon-tweet.png"></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu" id="menuv">
+        <div class="titre">
+            <h1>OUR MENU</h1>
+            <div class="line-bottom"></div>
+        </div>
+        <div class="menu-gallerie">
+            <div class="item">
+                <img src="images/smoothie-1.png">
+                <div class="desc">
+                    <h3>Hot Reafrenshment</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur <br>
+                         adipisicing elit. Molestiae.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="images/smoothie-2.png">
+                <div class="desc">
+                    <h3>Hot Reafrenshment</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur <br>
+                         adipisicing elit. Molestiae.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="images/ambergur-2.png">
+                <div class="desc">
+                    <h3>Hot Reafrenshment</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur <br>
+                         adipisicing elit. Molestiae.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="images/coca.png">
+                <div class="desc">
+                    <h3>Hot Reafrenshment</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur <br>
+                         adipisicing elit. Molestiae.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="images/plat.png">
+                <div class="desc">
+                    <h3>Hot Reafrenshment</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur <br>
+                         adipisicing elit. Molestiae.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="images/plat-2.png">
+                <div class="desc">
+                    <h3>Hot Reafrenshment</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur <br>
+                        adipisicing elit. Molestiae.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const icon = document.getElementById('icon');
+        const menu = document.getElementById('menu');
+
+        icon.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

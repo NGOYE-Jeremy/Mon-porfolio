@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>style_&_chic</title>
+</head>
+<body>
+    <nav>
+            <div class="logo">STYLE & CHIC</div>
+            <div class="nav">
+                <div class="nav-link">
+                    <img src="images/menu-button_icon-icons.com_72989.png" class="ham hamburger" onclick="hamburger()">
+                    <ul id="menu_hamburger">
+                        <img src="images/cross-black-circular-button_icon-icons.com_73054.png" class="ham closer" onclick="closer()">
+                        <li><a href="#">Acceille</a></li>
+                        <li><a href="#">A proppos de nous</a></li>
+                        <li><a href="#">gallerie</a></li>
+                        <li><a href="#">contacts</a></li>
+                    </ul>
+                </div>
+                <a href="C:\Users\H P\Desktop\mon-profil\index-p.html">
+                    <button class="btn">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Porfolio</span>
+                    </button>
+                </a>
+            </div>
+            
+    </nav>
+    <header>
+        <div class="text-box">
+            <h1>LES MEILLEURS MARQUES AUX MEILLEURS PRIX</h1>
+            <h3>Les vetements vous offrent une confiance</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing 
+                elit. Officia omnis similique porro quas deleniti! 
+                Asperiores doloremque, consequatur accusantium temp
+                ore animi saepe neque omnis amet sequi itaque earum in harum expedita!</p>
+        </div>
+    </header>
+
+    <section class="about">
+        <div class="titre">
+            <h1>A proppos</h1>
+            <div class="line"></div>
+        </div>
+        <div class="left-right">
+            <div class="left">
+                <div class="image">
+                    <img src="images/about-us.jpg" alt="photo-vetement">
+                </div>
+                <button>
+                    <span>visionner</span>
+                </button>
+            </div>
+            <div class="right">
+                <h1>Qui sommes nous ?</h1>
+                <p>Lorem ipsum, dolor sit amet
+                     consectetur adipisicing elit
+                     . Pariatur placeat corrupti,
+                      blanditiis alias at veritatis magn
+                      am nisi quis sit quia et, vero rep
+                      ellendus repellat, excepturi porro deleniti magni modi doloremque.</p>
+                <div class="line2"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection">
+        <div class="titre">
+            <h1>Collection</h1>
+            <div class="line"></div>
+        </div>
+        <div class="grid-gallerie">
+            <div class="item">
+                <div class="phto">
+                    <img src="images/polo.png" alt="polo">
+                </div>
+                <h1>polo</h1>
+                <div class="description">
+                    <p>un polo de qualité pour une prestence <br>digne de Franklin Saint</p>
+                    <span>prix : 0.0 Fcfa</span>
+                </div>
+            </div>
+            <div class="item">
+                <div class="phto">
+                    <img src="images/pantalon.png" alt="pantalon">
+                </div>
+                <h1>pantalon</h1>
+                <div class="description">
+                    <p>chez style & chic on privilégie la<br>prestence autant que l'élégence</p>
+                    <span>prix : 0.0 Fcfa</span>
+                </div>
+            </div>
+            <div class="item">
+                <div class="phto">
+                    <img src="images/robe.png" alt="robe">
+                </div>
+                <h1>robe</h1>
+                <div class="description">
+                    <p>une robe sortant tout droit d'un<br>compte de fé</p>
+                    <span>prix : 0.0 Fcfa</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts">
+        <div class="titre">
+            <h1>Contactes</h1>
+            <div class="line"></div>
+        </div>
+        <div class="carte-form">
+            <div class="carte"></div>
+            <form>
+                <h1>Envoyer un message</h1>
+                <div class="inputs">
+                    <label for="nom">nom</label>
+                    <input type="text" name="nom" required>
+
+                    <label for="email">email</label>
+                    <input name="email" type="email" required>
+
+                    <label for="message">message</label>
+                    <input type="text" name="message" class="message" required>
+
+                    <button type="submit">Envoyer</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="reseaux">
+            <div class="position">
+                <img src="images/home_icon-icons.com_73532.png" alt="icon-home"><span>Libreville / PK12</span>
+            </div>
+            <div class="boite-mail">
+                <img src="images/gmail_icon_137543.png" alt="icon-gmail"><span>jeremyngoye@gmail.com</span>
+            </div>
+            <div class="tel">
+                <img src="images/phone-call-auricular-symbol-in-black_icon-icons.com_56483.png" alt="icon-phone"><span>+241 077 69 35 82</span>
+            </div>
+            <div class="reseau">
+                <img src="images/whatsapp.png" alt="icon-whatsapp">
+                <img src="images/facebook_icon_137647.png" alt="icon-facebook">
+                <img src="images/instagram.png" alt="icon-instagramme">
+            </div>
+        </div>
+    </section>
+
+    <div class="footer">
+        <p>@copyrighting 2025 by ngoye-jeremy--programmeur</p>
+    </div>
+
+    <script>
+        var menu_hamburger = document.getElementById("menu_hamburger");
+
+        function hamburger(){
+            menu_hamburger.style.top = "70px";
+        }
+        function closer(){
+            menu_hamburger.style.top = "-300px"
+        }
+    </script>
+</body>
+</html>
