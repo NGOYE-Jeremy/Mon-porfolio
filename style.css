@@ -448,7 +448,7 @@ header .fas{
 .boite-mail a{
     color: blue;
 }
- i{
+.contacts-links i{
     color: rgb(0, 199, 136);
 }
 @media(max-width:900px){
