@@ -1,20 +1,20 @@
-var menu_hamburger = document.getElementById("menu_hamburger");
+let menu = document.getElementById("menu");
 
         function open_menu(){
-            menu_hamburger.style.right = "0px";
+            menu.style.right = "0px";
         }
         function close_menu(){
-            menu_hamburger.style.right = "-200px"
+            menu.style.right = "-200px"
         }
 
-        var texte = document.querySelector("h1");
-        var contenu = texte.innerHTML;
+        let texte = document.querySelector("h1");
+        let contenu = texte.innerHTML;
         
         texte.innerHTML = '';
 
-        var index = 0;
+        let index = 0;
 
-        var timer = setInterval(function(){
+        let timer = setInterval(function(){
             if (index < contenu.length){
                 texte.innerHTML += contenu.charAt(index);
                 index++;
@@ -24,17 +24,17 @@ var menu_hamburger = document.getElementById("menu_hamburger");
             }
         }, 100)
 
-        var text = document.querySelector("h3");
-        var conten = text.innerHTML;
+        let text = document.querySelector("h3");
+        let conten = text.innerHTML;
         
         text.innerHTML = '';
 
-        var inde = 0;
+        let index2 = 0;
 
-        var time = setInterval(function(){
-            if (inde < conten.length){
-                text.innerHTML += conten.charAt(inde);
-                inde++;
+        let time = setInterval(function(){
+            if (index2 < conten.length){
+                text.innerHTML += conten.charAt(index2);
+                index2++;
             }
             else{
                 clearInterval(time);
