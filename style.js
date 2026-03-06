@@ -1,10 +1,10 @@
-let menu = document.getElementById("menu");
+let menu_hamburger = document.getElementById("menu");
 
         function open_menu(){
-            menu.style.right = "0px";
+            menu_hamburger.style.right = "0px";
         }
         function close_menu(){
-            menu.style.right = "-200px"
+            menu_hamburger.style.right = "-200px"
         }
 
         let texte = document.querySelector("h1");
